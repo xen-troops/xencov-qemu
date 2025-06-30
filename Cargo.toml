@@ -1,0 +1,13 @@
+[package]
+name = "xencov-qemu"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+elf = "0.8.0"
+
+[build-dependencies]
+bindgen = "0.71.0"
